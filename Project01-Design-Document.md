@@ -21,7 +21,7 @@ see more about Stride at [here](./schedulingFlow/Stride scheduling flow).
 >```
 >__sys_cpu_share__ returns ___portion___ when it succeeded to get requested portion of CPU time
 - Total stride processes are able to get at most 80% of CPU time.
->For __exceeding request__, portion is ___set as 80%___ so system call sys_cpu_share(portion) returns 80.
+>For __exceeding request__, portion will not be guaranteed and process will run on MLFQ, so system call sys_cpu_share(portion) returns 0.
 - The rest 20% of CPU time should run for the MLFQ scheduling which is the default scheduling in this project
 
 see basic concept idea about Combining MLFQ and Stride [here](./schedulingFlow/Flow of Combined Scheduler).
