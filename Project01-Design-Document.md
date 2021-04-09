@@ -10,7 +10,7 @@ see more about MLFQ at [here](./schedulingFlow/MLFQ scheduling flow).
 
 - Guarantees portion of CPU to processes.
 - Process make a request on their own.
-- In this project, Stride will used with MLFQ **simultaneously**.
+- In this project, Stride will be used with MLFQ **simultaneously**.
 
 see more about Stride at [here](./schedulingFlow/Stride scheduling flow).
 
