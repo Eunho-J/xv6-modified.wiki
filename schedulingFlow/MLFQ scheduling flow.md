@@ -41,7 +41,7 @@
 - size of queue: `NPROC`
 
 - pop from queue & execute.
-- pop() increases `tickCount` of popped process.
+- pop() increases `turnCount` of popped process.
 - after execution of a process (when scheduler calls `yield()` ),
   - if `proc->turnCount < 5 && queue->level < 2` : push() to popped queue & set `proc->turnCount +=1`.
   - if `proc->turnCount >= 5 && queue->level < 2` : push() to 1 level lower queue & set `proc->turnCount = 0`.
