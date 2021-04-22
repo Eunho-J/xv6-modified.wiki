@@ -16,6 +16,8 @@
 
 - priority boost occurs **once a 100 ticks**.
 
+- check `mlfq_tickCount >= 100`
+
 - priority boost works like this :
 
   1. `pushall(highest_queue, popall(middle_queue))` : push all processes in the middle queue to highest queue.
@@ -30,11 +32,10 @@
 
 #### Trap
 
-- has `uint MLFQ_tickCount` : after 100 ticks, calls `priority boost()` 
 - for every timer interrupt: (this works only if it is MLFQ's turn in Stride scheduling)
 
   - increases `uint MLFQ_tickCount` and `proc->tickCount`
-  - check `proc->tickCount` and determine whether process to call `yield()` or keep execution.
+  - check `ticks_checker` and determine whether process to call `yield()` or keep execution.
 
 #### Queue
 
@@ -49,6 +50,6 @@
 
 #### Process
 
-- has `uint tickCount` variable for checking ticks taken for the process running
+- has `uint ticks_checker` variable for checking ticks taken for the process running (is defined in trap.c)
 
 - has `uint turnCount` variable for checking turns taken by the process (this will be used for Stride with different purpose)
