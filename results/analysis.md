@@ -2,16 +2,16 @@
 
 * 해당 Project의 스케쥴러 구동의 주요 코드부는 아래의 파일과 함수들을 참고하면 된다.
   * trap.c
-    * trap() - syscall과 timer interrupt 처리부 (syscall에서는 sys_yield와 sys_sleep에 대한 예외처리)
+    * trap() - syscall과 timer interrupt 처리부 (syscall에서는 sys_yield와 sys_sleep에 대한 예외처리 / timer interrupt에서는 프로세스 level에 따라 timeslice 만큼 동작 보장)
   * proc.c
     * scheduler()
-    * allocproc()
-    * userinit()
-    * fork()
+    * allocproc() - 프로세스 노드 변수값들 초기화
+    * userinit() - userinit process node의 mlfq_0 로의 push
+    * fork() - fork로 생성되는 process(userinit을 제외한 모든 process) node의 mlfq_0로의 push
     * priority_boost()
     * set_cpu_share()
-    * queue_init()
-    * 기타 queue_* 함수들
+    * queue_init() - scheduler queue header 초기화
+    * 기타 queue_* 함수들 - queue 관리
   * sysproc.c
     * sys_set_cpu_share()
     * sys_getlev()
