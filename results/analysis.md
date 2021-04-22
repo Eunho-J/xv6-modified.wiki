@@ -1,3 +1,28 @@
+# Analysis
+
+* 해당 Project의 스케쥴러 구동의 주요 코드부는 아래의 파일과 함수들을 참고하면 된다.
+  * trap.c
+    * trap() - syscall과 timer interrupt 처리부 (syscall에서는 sys_yield와 sys_sleep에 대한 예외처리)
+  * proc.c
+    * scheduler()
+    * allocproc()
+    * userinit()
+    * fork()
+    * priority_boost()
+    * set_cpu_share()
+    * queue_init()
+    * 기타 queue_* 함수들
+  * sysproc.c
+    * sys_set_cpu_share()
+    * sys_getlev()
+    * sys_yield()
+  * main.c
+    * main() - queue_intit() 호출
+
+
+
+
+
 ### test case 1
 
 case 1과 2는 동일 환경으로, mlfq의 프로세스들은 모두 비슷한 동작 시간을 가진 동일한 코드로 구성되어 있어 mlfq 내에서도 비슷한 점유율을 가지게 된다.
