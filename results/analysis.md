@@ -151,3 +151,13 @@ set_cpu_share 호출 시 기존 stride process들의 distance가 초기화 된�
 실제로 모든 프로세스가 stride에 진입한 이후부터는 약간의 오차를 제외한다면 본인의 share에 비례하여 실행될 것이다.
 
 ![](./res/manyStrides.jpg)
+
+이는 여러 stride process들의 요구 점유율을 5%로 늘려 최대치로 채워 시행한 test case 7을 통해 유추해 낼 수 있다.
+
+
+
+### test case 7
+
+cnt값의 오차 범위는 대략 1000 정도로 점유율 기준으로 대략 1%정도의 오차범위이다. 이 오차범위는 1~2 % 기준으로는 크지만 5% 이상으로 갈 경우 실질적으로 영향이 큰 정도의 오차는 아니게 된다.
+
+![](./res/manyStrides_5.jpg)
