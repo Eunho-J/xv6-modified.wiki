@@ -12,5 +12,6 @@
     - definitions
       - [MLFQ](/definitions/MLFQ definitions)
       - [Stride](/definitions/Stride definitions)
+    - [**Analysis**](./results/analysis)
 
 ***
