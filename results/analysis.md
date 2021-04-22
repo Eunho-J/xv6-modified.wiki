@@ -11,7 +11,7 @@
     * **priority_boost()**
     * **set_cpu_share()**
     * **queue_init()** - scheduler queue header 초기화
-    * 기타 **queue_* ** 함수들 - queue 관리
+    * 기타 **'queue_* '** 함수들 - queue 관리
   * **sysproc.c**
     * **sys_set_cpu_share()**
     * **sys_getlev()**
