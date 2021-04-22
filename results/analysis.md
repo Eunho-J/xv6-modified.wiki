@@ -110,3 +110,19 @@ mlfq 내의 프로세스가 종류가 다르기 때문에, 다른 점유율을 �
 | **mlfq levcnt** |                   | 68939   | 3.32             |
 | **mlfq total**  | 20                | 415221  | 20.03            |
 | **total**       |                   | 2072802 |                  |
+
+
+
+### test case 6
+
+6번째 test case는 56개의 stride process와 4개의 mlfq process 로 구성되어 있다.
+
+결과를 보면 1%인 process와 2%인 프로세스의 점유율이 같게 나오지만,
+
+set_cpu_share 호출 시 기존 stride process들의 distance가 초기화 된다는 점 때문에 이처럼 보이는 것이다.
+
+즉, 먼저 stride에 진입한 process는 더 많이 거리가 초기화 되므로, 실질적으로는 점유율을 더 많이 가지는 것처럼 보이는 것이다. 이는 먼저 호출된 1% 점유율을 요구하는 process의 cnt가 더 높은 경향을 보이는 것을 통해 추론할 수 있다.
+
+실제로 모든 프로세스가 stride에 진입한 이후부터는 약간의 오차를 제외한다면 본인의 share에 비례하여 실행될 것이다.
+
+![](./res/manyStrides.jpg)
