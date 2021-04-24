@@ -165,3 +165,19 @@ cnt값의 오차 범위는 대략 1000 정도로 점유율 기준으로 대략 1
 장기적인 관점에서, 그리고 대략적인 CPU 점유율 요구에 대해서는 오차 범위 내의 보장은 가능하다는 점을 알 수 있다.
 
 ![](./res/manyStrides_5.jpg)
+
+
+
+### test case 8
+
+case 8의 경우, MLFQ가 약 2%정도의 점유율을 더 가져가는 것을 관찰할 수 있다.
+
+이는 STRIDE 내에서 MLFQ가 20%이상을 점유할 수 있도록 하기 위해, 그리고 MLFQ 프로세스의 LEVEL별 timeslice를 지켜주기 위한 동작 방식 때문이다.
+
+MLFQ는 STRIDE 내의 다른 프로세스들이 무조건 4tick의 time slice를 가지고 동작하는 것과 다르게, MLFQ 내부의 프로세스가 끝난 후 소모된 tick이 4 이상이면 MLFQ의 턴을 종료하게 된다. 즉, 1 LEVEL 프로세스 동작(2 tick) 후 2 LEVEL 프로세스가 동작(4 tick)할 경우 한 턴에 6틱을 보장받게 된다. 해당 현상이 전체 비율에 비하면 빈번하지는 않지만, (priority boost가 일어날 때 마다 LEVEL 0 - LEVEL 1 에서 1 tick over, LEVEL 1 - LEVEL 2 에서 2 tick over 하여 3 ticks per priority boost 만큼 더 동작한다) 해당 현상으로 인해 MLFQ는 약 2~3%의 점유율을 추가로 갖게 된다.
+
+
+
+이전의 MLFQ_LEVCNT의 경우에 20에 가깝게 점유율이 나타난 것은, LEVCNT의 경우 getlev 호출로 인해 cnt가 실제 점유율보다 약간 적게 나타나기 때문이다.
+
+![](./res/testcase8.jpg)
