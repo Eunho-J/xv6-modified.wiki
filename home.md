@@ -15,7 +15,7 @@
     - [Design Dock](/project02/02_designDock)
       - [LWP](/project02/02/02_1_LWP)
       - [Scheduler Optimization](/project02/02/02_2_schedulerOptimize)
-    - [Analysis](/project02_03_Analysis)
+    - [Analysis](/project02/03_Analysis)
 
 ***
 
