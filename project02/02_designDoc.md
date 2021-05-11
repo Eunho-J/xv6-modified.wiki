@@ -34,3 +34,21 @@
 
 ### Scheduler Optimization
 
+ To optimize scheduler for LWP running, 'time allotment' and 'time quantum' needs to be rearranged as shown below.
+
+###### MLFQ
+
+- Time quantum
+  - Highest priority queue: `5 ticks`
+  - Middle priority queue: `10 ticks`
+  - Lowest priority queue: `20 ticks`
+- Time allotment(Turn allotment)
+  - Highest priority queue: `20 ticks(4 turns)`
+  - Middle priority queue: `40 ticks(4 turns)`
+- Priority boost period
+  - Once a `200 ticks`
+
+###### Stride
+
+- Time quantum: `5 ticks`
+
