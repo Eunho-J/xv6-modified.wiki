@@ -1,8 +1,8 @@
 # Design Document
 
-### LWP
+## LWP
 
-##### Basic implementing concepts
+### Basic implementing concepts
 
  As every LWP running rules are tied with LWP Group, it will be easy to manage thread when threads are tied to list in their process. But as we cannot know how many thread will be created in a process, "Linked List" will be a good option for list implementation. In this case, we can reuse "Linked list queue" algorithm implemented for the MLFQ & Stride scheduler.
 
@@ -12,9 +12,9 @@
 
  For the stability of the system, the maximum number of thread(LWP)s in the entire system is `NTHREAD`(defined in `proc.h`).
 
-##### Interaction with other services in xv6
+### Interaction with other services in xv6
 
-###### Interaction with system calls
+#### Interaction with system calls
 
  Interaction with system calls can be distinguished by ***'per process'*** and ***'per thread'*** depending on the extent of the effect of the system call.
 
@@ -28,15 +28,15 @@
   - Basic Operations(create, join, exit) : These operations are managing threads.
   - `sys_sleep()` : Only the requested thread sleeps for the requested time.
 
-###### Interaction with scheduler(MLFQ & Stride)
+#### Interaction with scheduler(MLFQ & Stride)
 
 ​	For interaction with MLFQ & Stride scheduler, we need to optimize scheduler. This will be dealt with in detail in the next paragraph.
 
-### Scheduler Optimization
+## Scheduler Optimization
 
  To optimize scheduler for LWP running, 'time allotment' and 'time quantum' needs to be rearranged as shown below.
 
-###### MLFQ
+#### MLFQ
 
 - Time quantum
   - Highest priority queue: `5 ticks`
@@ -48,7 +48,7 @@
 - Priority boost period
   - Once a `200 ticks`
 
-###### Stride
+#### Stride
 
 - Time quantum: `5 ticks`
 
