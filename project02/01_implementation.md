@@ -1,16 +1,18 @@
 # Implementation
 
-## Process & Thread
+### Process & Thread
 
 Process is an unit of task. Process can divide task into small pieces called thread. As process is an unit of task, each processes have individual spaces and resources, which cannot be disturbed by others. Threads, in the other hand, share space and resources in the process where they belong except having individual stacks.
 
-#### Context Switch
+
+
+###### Context Switch
 
 Process context switch replaces the entire virtual memory and registers, while the thread switch replaces only the stack and registers.
 
 
 
-## POSIX Thread
+### POSIX Thread
 
 ```c
 int pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void * arg);
@@ -29,7 +31,7 @@ Terminate the thread and pass `ret_val` to another thread(or process) waiting fo
 
 
 
-## Thread in xv6
+### Thread in xv6
 
 ```c
 int thread_create(thread_t * thread, void * (*start_routine)(vo
