@@ -11,11 +11,11 @@
       - [Interfaces](/schedulingFlow/Interface execution flow)
     - [**Analysis**](./results/analysis)
 - **Project 02**
-    - [Implementation](/project02/01_implementation)
-    - [Design Doc](/project02/02_designDoc)
+    - **[Implementation](/project02/01_implementation)**
+    - **[Design Doc](/project02/02_designDoc)**
       - [LWP](/project02/02/02_1_LWP)
       - [Scheduler Optimization](/project02/02/02_2_schedulerOptimize)
-    - [Analysis](/project02/03_Analysis)
+    - **[Analysis](/project02/03_Analysis)**
 
 ***
 
