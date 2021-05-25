@@ -43,5 +43,5 @@ sleeptest(void)
 
 
 
-**전체 테스트 코드는 `test_thread.c`와 `test_thread2.c`를 참고*
+- *전체 테스트 코드는 `test_thread.c`와 `test_thread2.c`를 참고*
 
