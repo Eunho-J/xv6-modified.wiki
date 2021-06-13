@@ -21,7 +21,7 @@
     - **Design Doc**
         - [Milestone 1 - Sync](/project03/m1/sync)
         - [Milestone 2 - Expend maximum size of file](/project03/m2/moreindirects)
-        - Milestone 3 - Pread, Pwrite
+        - [Milestone 3 - Pread, Pwrite](/project03/m3/prw)
 
 ***
 
