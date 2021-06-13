@@ -16,6 +16,6 @@
     - **[Implementation](/project03/imp)**
     - **Design Doc**
       - [Milestone 1](/project03/m1/sync)
-      - Milestone 2
+      - [Milestone 2 - Expend maximum size of file](/project03/m2/moreindirects)
       - Milestone 3
 
