@@ -1,6 +1,6 @@
 # Multiple Indirect Blocks
 
-![multiple indirect blocks](/mib.jpg)
+![multiple indirect blocks](./mib.jpg)
 
 
 
