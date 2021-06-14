@@ -131,3 +131,40 @@ sync(void)
 }
 ```
 
+User 프로세스에서 `sync()`를 호출하지 않으면 프로세스가 종료되거나 `sys_close()`를 호출해도 `install_trans()`가 실행되지 않았을 수 있기 때문에, `exit()`과 `fileclose()`에서 `sync()`를 호출해 주어야 한다.
+
+```c
+//proc.c
+void
+exit(void)
+{ 
+  //...생략...
+
+  begin_op();
+  iput(curproc->cwd);
+  end_op();
+  sync();						//disk에 변경사항 적용
+  curproc->cwd = 0;
+
+  //...생략...
+}
+```
+
+```c
+//file.c
+void
+fileclose(struct file *f)
+{
+  //...생략...
+    
+  if(ff.type == FD_PIPE)
+    pipeclose(ff.pipe, ff.writable);
+  else if(ff.type == FD_INODE){
+    begin_op();
+    iput(ff.ip);
+    end_op();
+	sync();						//disk에 변경사항 적용
+  }
+}
+```
+
