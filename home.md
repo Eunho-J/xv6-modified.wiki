@@ -3,7 +3,7 @@
 ## Contents
 
 - **Project 01**
-    - __[Implementation](/Eunho-J/xv6-modified/wiki/3 Implementation specification)__
+    - __[Implementation](/Eunho-J/xv6-modified/wiki/3-Implementation-specification)__
     - __[Design Doc](/Eunho-J/xv6-modified/wiki/Project01-Design-Document)__
       - [MLFQ](/Eunho-J/xv6-modified/wiki/MLFQ_scheduling_flow)
       - [Stride](/Eunho-J/xv6-modified/wiki/Stride_scheduling_flow)
