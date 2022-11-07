@@ -5,23 +5,23 @@
 - **Project 01**
     - __[Implementation](/3 Implementation specification)__
     - __[Design Doc](/Project01-Design-Document)__
-      - [MLFQ](/schedulingFlow/MLFQ scheduling flow)
-      - [Stride](/schedulingFlow/Stride scheduling flow)
-      - [MLFQ on Stride](/schedulingFlow/Flow of Combined Scheduler)
-      - [Interfaces](/schedulingFlow/Interface execution flow)
-    - [**Analysis**](./results/analysis)
+      - [MLFQ](/Eunho-J/xv6-modified/wiki/MLFQ_scheduling_flow)
+      - [Stride](/Eunho-J/xv6-modified/wiki/Stride_scheduling_flow)
+      - [MLFQ on Stride](/Eunho-J/xv6-modified/wiki/Flow_of_Combined_Scheduler)
+      - [Interfaces](/Eunho-J/xv6-modified/wiki/Interface_execution_flow)
+    - [**Analysis**](/Eunho-J/xv6-modified/wiki/analysis)
 - **Project 02**
-    - **[Implementation](/project02/01_implementation)**
-    - **[Design Doc](/project02/02_designDoc)**
-      - [LWP](/project02/02/02_1_LWP)
-      - [Scheduler Optimization](/project02/02/02_2_schedulerOptimize)
-    - **[Analysis](/project02/03_Analysis)**
+    - **[Implementation](/Eunho-J/xv6-modified/wiki/01_implementation)**
+    - **[Design Doc](/Eunho-J/xv6-modified/wiki/02_designDoc)**
+      - [LWP](/Eunho-J/xv6-modified/wiki/02_1_LWP)
+      - [Scheduler Optimization](/Eunho-J/xv6-modified/wiki/02_2_schedulerOptimize)
+    - **[Analysis](/Eunho-J/xv6-modified/wiki/03_Analysis)**
 - **Project 03**
-    - **[Implementation](/project03/imp)**
+    - **[Implementation](/Eunho-J/xv6-modified/wiki/imp)**
     - **Design Doc**
-        - [Milestone 1 - Sync](/project03/m1/sync)
-        - [Milestone 2 - Expend maximum size of file](/project03/m2/moreindirects)
-        - [Milestone 3 - Pread, Pwrite](/project03/m3/prw)
+        - [Milestone 1 - Sync](/Eunho-J/xv6-modified/wiki/sync)
+        - [Milestone 2 - Expend maximum size of file](/Eunho-J/xv6-modified/wiki/moreindirects)
+        - [Milestone 3 - Pread, Pwrite](/Eunho-J/xv6-modified/wiki/prw)
 
 ***
 
