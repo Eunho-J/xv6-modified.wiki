@@ -1,4 +1,4 @@
-# Wiki for "XV6 - MLFQ & Stride Scheduler"
+# Wiki for "Modified XV6 - MLFQ & Stride Scheduler / Thread / Larger Pages"
 
 ## Contents
 
